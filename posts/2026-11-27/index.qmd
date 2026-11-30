@@ -5,6 +5,9 @@ author: "Grupo de Usuari@s de R"
 date: "2026-11-27"
 categories: [noticias]
 description: "Novedades de R, RStudio, Posit, Shiny, paquetes y eventos de R, para revisar en la reunión mensual del 30 de noviembre."
+format:
+  html:
+    toc: true
 image: img/shiny.jpg
 ---
 
@@ -15,27 +18,124 @@ Algunas novedades de R y su ecosistema, para revisar en la junta del lunes 30 de
 ::: {.noticia}
 **Actualizaciones de RStudio**
 
-<!-- ![](img/rstudio_novedades.jpg){.imagen-derecha} -->
+![](img/rstudio_git_compare.png){.imagen-derecha}
 
-*Más Git en el editor, división de paneles y R por proyecto*
+*Cambios de Git en el editor, comparación de versiones, división de paneles*
 
-La versión de noviembre incluye algunas novedades sobre Git: el **margen del editor** marca las líneas agregadas, cambiadas o eliminadas desde el último commit, y también a **comparar versiones** del documento lado a lado, resaltando las diferencias.
+La actualización de noviembre incluye algunas novedades: el **margen del editor** marca las líneas agregadas, cambiadas o eliminadas desde el último commit en Git, y también permite **comparar versiones** del documento lado a lado, resaltando las diferencias.
 
 Recientemente se agregó la **división del editor** (horizontal y vertical).
 
 [Release notes](https://docs.posit.co/ide/news/) · [Positron](https://positron.posit.co/)
 :::
 
+
 ::: {.noticia}
-**rig dentro de RStudio**
+**rig en RStudio**
 
 ![](img/rig.jpg){.imagen-derecha}
 
-[RStudio](https://posit.co/products/open-source/rstudio/) ahora trae [rig](https://github.com/r-lib/rig) incorporado, que permite cambiar entre versiones de R.
-
-Si el proyecto (por ejemplo, vía [`renv`](https://rstudio.github.io/renv/)) pide otra versión de R, avisa y ofrece cambiar, instalándola en segundo plano si falta. Si la biblioteca de renv está vacía, ofrece `renv::restore()`.
+RStudio ahora trae [rig](https://github.com/r-lib/rig) incorporado, que permite **cambiar entre versiones de R**. Si el proyecto (por ejemplo, vía [`renv`](https://rstudio.github.io/renv/)) pide otra versión de R, ErStudio avisa y ofrece instalar esa versión de R y cambiarse a ella.
 
 [Blog post sobre rig 0.11.0](https://opensource.posit.co/blog/2026-10-15_rig-0-11-0-part-three/) · [Repositorio de rig](https://github.com/r-lib/rig)
+:::
+
+
+::: {.noticia}
+**Posit AI Pass**
+
+![](img/posit_ai_pass.jpg){.imagen-derecha}
+
+_Posit AI_ pasó a llamarse [Posit AI Pass](https://posit.co/blog/posit-ai-now-posit-ai-pass). Es un servicio que te permite usar distintos modelos de IA (como Claude y modelos de pesos abiertos como GLM 5.3 y Kimi K3) directamente en RStudio. De todas formas, Posit Assistant también funciona con tu propio proveedor de modelos, sin necesidad del Pass.
+
+[Anuncio](https://posit.co/blog/posit-ai-now-posit-ai-pass)
+:::
+
+## Inteligencia artificial
+
+::: {.noticia}
+**Actualización de `shinychat`**
+
+![](img/shinychat.jpg){.imagen-derecha}
+
+[Actualización de `shinychat`](https://opensource.posit.co/blog/2026-09-15_shinychat-r-0.5.0-python-0.7.1/), paquete para crear apps de chat de IA con R y Shiny. Ahoraes más fácil crear apps de chat con `page_chat()`. Ahora traen historial de conversaciones, edición y ramificación de mensajes, mejores bienvenidas, adjuntos y comandos con barra de progreso,  
+
+[Anuncio de la actualización](https://opensource.posit.co/blog/2026-09-15_shinychat-r-0.5.0-python-0.7.1/) · [Sitio del paquete](https://posit-dev.github.io/shinychat/r/)
+:::
+
+
+::: {.noticia}
+**Lanzamiento de `commons`**
+
+![](img/commons.jpg){.imagen-derecha}
+
+Paquete de R para construir agentes de análisis de datos confiables. Los agentes buscan primero en un conjunto de código confiable y, cuando una respuesta usa ese código, la marcan como verificada. 
+
+La idea central de `commons` es mejorar las respuestas de la IA dándole acceso y documentación adecuados para ejecutar código validado por humanos. Está construido sobre [ellmer](https://ellmer.tidyverse.org/) y [shinychat](https://posit-dev.github.io/shinychat/r/).
+
+[Anuncio de lanzamiento](https://opensource.posit.co/blog/2026-09-15_commons-0-1-0/) · [Sitio web del paquete](https://posit-dev.github.io/commons/)
+
+[Resumen de la presentación en `posit::conf(2026)`](https://opensource.posit.co/blog/2026-10-09_ai-newsletter/)
+:::
+
+
+::: {.noticia}
+**Actualizaciones de Posit Assistant**
+
+Posit Assistant, el asistente de IA para analizar datos y programar dentro de RStudio y Positron, ha lanzado versiones casi semanales. Algunas de las novedades más relevantes:
+
+![](img/posit_assistant.png){.imagen-derecha}
+
+- **Modo Auto por defecto**: un clasificador de IA revisa cada acción del agente y aprueba las seguras, mostrando el motivo de su decisión, para implementar cambios más rápido. También hay modo de solo lectura (`/readonly`) y un sandbox para comandos de shell.
+- **Creación de subagentes**: delega exploración y tareas simples a modelos más baratos, con costo y uso de tokens visibles en cada turno.
+- **Usabilidad**: conversaciones en pestañas y ventanas propias, búsqueda dentro de conversaciones (incluyendo bloques de código), y mejoras de rendimiento en conversaciones largas.
+- **Tareas en segundo plano**: el código en R, Python y shell puede correr en segundo plano, y si un comando pasa de 30 segundos se mueve solo.
+- **Más modelos en Posit AI Pass**: Claude, GPT, Gemini, Kimi, DeepSeek y GLM. También soporta Amazon Bedrock, Snowflake Cortex, Databricks, Google Vertex, OpenRouter, Ollama o LM Studio, además de motores de agentes como Claude Agent, Codex y GitHub Copilot.
+- **Ecosistema**: soporte de servidores MCP con OAuth, plugins con _skills_, ganchos (_hooks_) configurables, y controles de administración para organizaciones.
+
+[Notas de la versión](https://assistant.posit.co/release-notes/)
+:::
+
+
+
+::: {.noticia}
+**R+AI 2026**
+
+![Imagen de R+AI 2026](img/rplusai.jpg){.imagen-derecha}
+
+*Conferencia del [R Consortium](https://r-consortium.org/) sobre R e inteligencia artificial, 10 y 11 de noviembre, en línea*
+
+Trató aprendizaje automático y modelos de lenguaje en R, herramientas de programación asistida por IA, despliegues en la industria e investigación en IA responsable. Las keynotes fueron de Andrew Heiss y Mine Çetinkaya-Rundel, y las charlas quedaron grabadas en el canal de YouTube del R Consortium.
+
+[Sitio de R+AI 2026](https://rconsortium.github.io/RplusAI_website/)
+:::
+
+
+
+## Shiny
+
+::: {.noticia}
+**Actualización de Shiny**
+
+![](img/shiny.jpg){.imagen-derecha}
+
+Ahora viene con una _skill_ para que los modelos de IA sepan crear mejores apps.
+
+[watcher 0.2.0](https://watcher.r-lib.org/) es el nuevo motor de la **recarga automática** de [Shiny](https://shiny.posit.co/). Usar `options(shiny.autoreload = TRUE)`.
+
+Además, Shiny 1.14.0 agregó `startApp()`, que corre una app sin bloquear la sesión.
+
+[Blog post sobre la actualización de Shiny](https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/) 
+:::
+
+::: {.noticia}
+**Lanzamiento de `shinyreact`**
+
+![](img/shinyreact.jpg){.imagen-derecha}
+
+[El nuevo paquete `shinyreact`](https://opensource.posit.co/blog/2026-09-30_introducing-shinyreact/) permite usar componentes [React](https://react.dev/) (todo el ecosistema [npm](https://www.npmjs.com/)) con la computación reactiva de [Shiny](https://shiny.posit.co/) en el servidor, y trae _skills_ para agentes de IA que ayudan a construir o convertir apps.
+
+[Anuncio de lanzamiento](https://opensource.posit.co/blog/2026-09-30_introducing-shinyreact/) · [Sitio del paquete](https://posit-dev.github.io/shinyreact/)
 :::
 
 ::: {.noticia}
@@ -52,61 +152,19 @@ RStudio ya marcó [RPubs](https://rpubs.com/) y [ShinyApps.io](https://www.shiny
 [Anuncio](https://posit.co/blog/migrating-connect-cloud-posits-unified-publishing-solution) · [Guía de migración](https://docs.posit.co/connect-cloud/user/shinyapps-migration.html)
 :::
 
-::: {.noticia}
-**Posit AI Pass**
-
-![](img/posit_ai_pass.jpg){.imagen-derecha}
-
-*El servicio de modelos se renombra para no confundirlo con Posit Assistant*
-
-_Posit AI_ pasó a llamarse [Posit AI Pass](https://posit.co/blog/posit-ai-now-posit-ai-pass). Es un servicio que te permite usar distintos modelos de IA (como Claude y modelos de pesos abiertos como GLM 5.3 y Kimi K3) directamente en RStudio. El primer mes cuesta US$5 y luego desde US$20 al mes. 
-
-De todas formas, Posit Assistant también funciona con tu propio proveedor de modelos, sin necesidad del Pass.
-
-[Anuncio](https://posit.co/blog/posit-ai-now-posit-ai-pass)
-:::
-
-## Shiny
-
-::: {.noticia}
-**Actualización de Shiny**
-
-![](img/shiny.jpg){.imagen-derecha}
-
-*Recarga automática sin polling*
-
-[watcher 0.2.0](https://watcher.r-lib.org/) salió en [CRAN](https://cran.r-project.org/) el 29 de junio como un observador de archivos de uso general, y ahora es el nuevo motor de la **recarga automática** de [Shiny](https://shiny.posit.co/). 
-
-Además, Shiny 1.14.0 agregó `startApp()`, que corre una app sin bloquear la sesión.
-
-[Blog post sobre la actualización de Shiny](https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/) · [Blog post de watcher](https://opensource.posit.co/blog/2026-06-29_watcher-0-2-0/)
-:::
-
-::: {.noticia}
-**shinyreact**
-
-![](img/shinyreact.jpg){.imagen-derecha}
-
-*Interfaz React con servidor Shiny*
-
-Permite usar componentes [React](https://react.dev/) (todo el ecosistema [npm](https://www.npmjs.com/)) con la computación reactiva de [Shiny](https://shiny.posit.co/) en el servidor, y trae skills para agentes de IA que ayudan a construir o convertir apps. Está disponible para R y Python.
-
-[Anuncio](https://opensource.posit.co/blog/2026-09-30_introducing-shinyreact/) · [Sitio](https://posit-dev.github.io/shinyreact/) · [CRAN](https://cran.r-project.org/package=shinyreact) · [GitHub](https://github.com/posit-dev/shinyreact)
-:::
-
-::: {.noticia}
-**shinychat 0.5.0**
-
-![](img/shinychat.jpg){.imagen-derecha}
-
-*Aplicaciones de chat completas en Shiny*
-
-Trae historial de conversaciones, edición y ramificación de mensajes, adjuntos y comandos con barra, además del layout `page_chat()` de pantalla completa.
-
-[Anuncio](https://opensource.posit.co/blog/2026-09-15_shinychat-r-0.5.0-python-0.7.1/) · [Sitio](https://posit-dev.github.io/shinychat/r/) · [CRAN](https://cran.r-project.org/package=shinychat) · [GitHub](https://github.com/posit-dev/shinychat)
-:::
-
 ## Paquetes
+
+::: {.noticia}
+**dplyr 1.2.0**
+
+![](img/dplyr.png){.imagen-derecha}
+
+La actualización de `dplyr` agrega `filter_out()`, el complemento de `filter()`, los helpers `when_any()` y `when_all()`, y `recode_values()` y `replace_values()`. 
+
+Además, `if_else()` y `case_when()` quedaron hasta 30 veces más rápidas.
+
+[Blog](https://tidyverse.org/blog/2026/02/dplyr-1-2-0/) · [Sitio de dplyr](https://dplyr.tidyverse.org/)
+:::
 
 ::: {.noticia}
 **mizu 0.1.0 llega a CRAN**
@@ -134,46 +192,34 @@ Opera junto a otros dos paquetes del mismo autor, [Charlie Gao](https://shikokuc
 
 *El sistema OOP pensado como sucesor de S3 y S4*
 
-[S7 1.0.0 llegó a CRAN el 19 de noviembre](https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/). Lo diseñó el grupo de trabajo de POO del [R Consortium](https://r-consortium.org/), con representantes de [R-Core](https://www.r-project.org/contributors.html), [Bioconductor](https://www.bioconductor.org/) y [tidyverse](https://www.tidyverse.org/)/[Posit](https://posit.co/). Requiere R ≥ 4.2.0, y entre los paquetes que ya lo usan están `ggplot2`, `ellmer`, `vitals` y `shinychat`.
+[S7 1.0.0 llegó a CRAN el 19 de noviembre](https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/). Lo diseñó el grupo de trabajo de [_programación orientada a objetos_](https://es.wikipedia.org/wiki/Programación_orientada_a_objetos) del [R Consortium](https://r-consortium.org/), con representantes de [R-Core](https://www.r-project.org/contributors.html), [Bioconductor](https://www.bioconductor.org/) y [tidyverse](https://www.tidyverse.org/)/[Posit](https://posit.co/). Requiere R 4.2.0, y entre los paquetes que ya lo usan están `ggplot2`, `ellmer`, `vitals` y `shinychat`.
 
-[Sitio de S7](https://rconsortium.github.io/S7/) · [Blog post sobre el lanzamiento de S7](https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/)
+[Blog post sobre el lanzamiento de S7](https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/)· [Sitio de S7](https://rconsortium.github.io/S7/) · [Mensaje de actualización anterior](https://opensource.posit.co/blog/2024-11-07_s7-0-2-0/) · 
 :::
 
-::: {.noticia}
-**dplyr 1.2.0**
+<!-- ::: {.noticia} -->
+<!-- **Paquetes de R chilenos: `territorial`** -->
 
-![](img/dplyr.png){.imagen-derecha}
+<!-- ![](img/territorial.png){.imagen-derecha} -->
 
-La actualización de `dplyr` agrega `filter_out()`, el complemento de `filter()`, los helpers `when_any()` y `when_all()`, y `recode_values()` y `replace_values()`. 
+<!-- *Limpieza y validación de datos comunales, provinciales y regionales de Chile* -->
 
-Además, `if_else()` y `case_when()` quedaron hasta 30 veces más rápidas.
+<!-- Si trabajas con datos que representen unidades territoriales de Chile, este paquete te ayudará con los nombres oficiales y códigos únicos de regiones, provincias y comunas. Incluye funciones para limpiar nombres de comunas, ayudar a su redacción, convertir entre nombres y códigos, e incluso un juego interactivo de preguntas. -->
 
-[Blog](https://tidyverse.org/blog/2026/02/dplyr-1-2-0/) · [Sitio de dplyr](https://dplyr.tidyverse.org/)
-:::
-
-::: {.noticia}
-**Paquetes de R chilenos: `territorial`**
-
-![](img/territorial.png){.imagen-derecha}
-
-*Limpieza y validación de datos comunales, provinciales y regionales de Chile*
-
-Si trabajas con datos que representen unidades territoriales de Chile, este paquete te ayudará con los nombres oficiales y códigos únicos de regiones, provincias y comunas. Incluye funciones para limpiar nombres de comunas, ayudar a su redacción, convertir entre nombres y códigos, e incluso un juego interactivo de preguntas.
-
-[Sitio del paquete](https://bastianolea.github.io/territorial)
-:::
+<!-- [Sitio del paquete](https://bastianolea.github.io/territorial) -->
+<!-- ::: -->
 
 
 ::: {.noticia}
 **data-dict**
 
-![](img/data_dict.ong){.imagen-derecha}
+![](img/data-dict.png){.imagen-derecha}
 
 *Diccionarios de datos en YAML, validables y renderizables*
 
-Es una herramienta de línea de comandos, no un paquete de R. `data-dict draft` perfila los datos y genera un borrador, `data-dict validate-data` comprueba que los datos cumplan el diccionario, y `data-dict render` produce una página HTML autocontenida. Incluye un skill para que agentes de IA redacten el diccionario. Hadley Wickham lo mostró en un Data Science Lab en junio, junto con [parquet](https://parquet.apache.org/) y [Claude Code](https://www.anthropic.com/claude-code).
+Es una herramienta de línea de comandos para documentar conjuntos de datos. Está diseñado para que lo usen agentes de IA. `data-dict draft` perfila los datos y genera un borrador, `data-dict validate-data` comprueba que los datos cumplan el diccionario, y `data-dict render` produce una página HTML autocontenida.
 
-[Quickstart](https://data-dict.tidyverse.org/quickstart.html)
+[Guía de uso](https://data-dict.tidyverse.org/quickstart.html)
 :::
 
 ::: {.noticia}
@@ -183,21 +229,9 @@ Es una herramienta de línea de comandos, no un paquete de R. `data-dict draft` 
 
 *Población oficial para cruzar con tus datos*
 
-Entrega tablas de población de fuentes oficiales, como `censo_poblacion_2024`, y `agregar_poblacion()`, que infiere si tus datos son comunales, regionales o nacionales y funciona con nombres o códigos únicos territoriales. Depende de [territorial](https://github.com/bastianolea/territorial) y se instala desde [R-Universe](https://r-universe.dev/).
+Entrega tablas de población de fuentes oficiales, como `censo_poblacion_2024`, y ofrece la función `agregar_poblacion()`, que agrega automáticamente la población a una tabla de datos comunales o regionales. Depende de [territorial](https://github.com/bastianolea/territorial) y se instala desde [R-Universe](https://r-universe.dev/).
 
-[Sitio del paquete](https://bastianolea.github.io/poblador)
-:::
-
-::: {.noticia}
-**commons**
-
-![](img/commons.jpg){.imagen-derecha}
-
-*Agentes de análisis de datos con "etiquetas de confianza"*
-
-Es un paquete de R para construir agentes de análisis de datos confiables. Los agentes buscan primero en un conjunto de código confiable y, cuando una respuesta usa ese código, la marcan como verificada. Si no lo encuentran, escriben código nuevo respaldado por contexto verificado o dan una respuesta no confiable, y cada respuesta muestra de qué camino proviene. Está construido sobre [ellmer](https://ellmer.tidyverse.org/), [chatlas](https://posit-dev.github.io/chatlas/) y [shinychat](https://posit-dev.github.io/shinychat/r/).
-
-[Anuncio](https://opensource.posit.co/blog/2026-09-15_commons-0-1-0/) · [Sitio](https://posit-dev.github.io/commons/) · [CRAN](https://cran.r-project.org/package=commons) · [GitHub](https://github.com/posit-dev/commons)
+[Sitio web del paquete](https://bastianolea.github.io/poblador)
 :::
 
 
@@ -208,9 +242,9 @@ Es un paquete de R para construir agentes de análisis de datos confiables. Los 
 
 *Sesión de R personalizada en el navegador, sin servidor ni instalación*
 
-[`webrarian`](https://coatless-wasm.github.io/webrarian/) empaqueta tus paquetes, scripts y datos en un sitio estático. Quien lo abre encuentra una sesión de R con editor, consola, explorador de archivos y panel de gráficos, todo listo. Como no hay servidor de cómputo, cualquier hosting estático sirve.
+[`webrarian`](https://coatless-wasm.github.io/webrarian/) empaqueta tus paquetes, scripts y datos en un sitio estático. Manda el link para que tus usuarios/as se encuenten con una sesión de R con editor, consola, explorador de archivos y panel de gráficos, todo listo. Sin servidor!
 
-El paquete usa [webR](https://github.com/r-wasm/webr), la versión de R compilada a WebAssembly, y requiere R 4.4 o superior. Por ahora se instala desde GitHub con `pak::pak("coatless-wasm/webrarian")`. Según su autor, es útil para explorar un proyecto completo y para sitios que deban funcionar sin conexión.
+El paquete usa [webR](https://github.com/r-wasm/webr), la versión de R compilada a WebAssembly, y requiere R 4.4 o superior. Por ahora se instala desde GitHub con `pak::pak("coatless-wasm/webrarian")`.
 
 [Sitio web del paquete](https://coatless-wasm.github.io/webrarian/) · [GitHub](https://github.com/coatless-wasm/webrarian) · [Anuncio](https://blog.thecoatlessprofessor.com/posts/introducing-webrarian/)
 :::
@@ -220,42 +254,69 @@ El paquete usa [webR](https://github.com/r-wasm/webr), la versión de R compilad
 ::: {.noticia}
 **Posit Impact: Paulo Villarroel**
 
-![Imagen de Posit Impact Awards](img/posit_impact.jpg){.imagen-derecha}
+![](img/posit_impact.png.webp){.imagen-derecha}
 
-*Un chileno ganó en la categoría "Mission-Critical Impact"*
+[Paulo Villarroel Tapia](https://paulovillarroel.github.io), del Ministerio de Salud de Chile, ganó en la categoría _Mission-Critical Impact_ del [Posit Impact Awards](https://posit.co/blog/2026-posit-impact-awards). Paulo construyó con R, [Positron](https://positron.posit.co/) y [Quarto](https://quarto.org/) un sistema que cada mes lee unos 450.000 registros clínicos buscando sospecha de cáncer, con un clasificador de tres capas (heurísticas clínicas y embeddings semánticos). Alimenta a los 29 servicios de salud del país y fue la base del Plan Oncológico de 90 días. El modelo señala casos para que los profesionales locales tomen decisiones clínicas.
 
-Paulo Villarroel Tapia, del [Ministerio de Salud de Chile](https://www.minsal.cl/), construyó con R, [Positron](https://positron.posit.co/) y [Quarto](https://quarto.org/) un sistema que cada mes lee unos 450.000 registros clínicos buscando sospecha de cáncer, con un clasificador de tres capas (heurísticas clínicas y embeddings semánticos). Alimenta a los 29 servicios de salud del país y fue la base del Plan Oncológico de 90 días. El modelo señala casos, pero la decisión clínica la toman los equipos locales.
-
-[Artículo](https://posit.co/blog/2026-posit-impact-awards)
+[Sitio web de Paulo Villarroel](https://paulovillarroel.github.io) · [Anuncio](https://blog.thecoatlessprofessor.com/posts/introducing-webrarian/)
 :::
 
 ::: {.noticia}
 **HackeaR (LatinR 2026)**
 
-![HackeaR en LatinR 2026](img/latinr.jpg){.imagen-derecha}
+![](img/latinr.jpg){.imagen-derecha}
 
 *Dos horas de contribuciones a R*
 
-Fue el 13 de noviembre en Medellín, con 27 participantes y un tablero con 25 propuestas de trabajo en buenas prácticas, documentación y traducción. Aporta un dato práctico: no hace falta ser experto para contribuir a R.
+Fue el 13 de noviembre en Medellín, con 27 participantes y un tablero con 25 propuestas de trabajo en buenas prácticas, documentación y traducción. Prueba de que no hace falta ser experto para contribuir a R!
 
 [Crónica de rOpenSci](https://ropensci.org/es/blog/2026/11/20/hackear-latinr2026/) · [LatinR](https://latinr.org/)
 :::
 
 ## Eventos
 
-### Próximos
+### Pasados
 
 ::: {.noticia}
-**useR!2027 en Santiago de Chile**
+**Posit::conf 2026**
 
-![Facultad de Matemáticas UC, sede de useR!2027](img/user2027.jpg){.imagen-derecha}
+![](img/positconf2026.png){.imagen-derecha}
 
-*Del 20 al 23 de julio de 2027, en el Centro de Extensión UC*
+*La conferencia anual de Posit, con foco en IA y en Positron*
 
-[useR!](https://user2027.r-project.org/) es la conferencia anual de la comunidad de R, sin fines de lucro y organizada por voluntarios con apoyo de la [R Foundation](https://www.r-project.org/foundation/). En 2027 llega por primera vez a Sudamérica, a Santiago, y coincide con la décima edición de [LatinR](https://latinr.org/). El llamado a propuestas abre el 15 de diciembre de 2026 y cierra el 30 de enero de 2027, y el registro abre el 15 de marzo. La sede es la Facultad de Matemáticas de la Pontificia Universidad Católica de Chile.
+La keynote del equipo de IA de Posit trató sobre cómo construir agentes de datos **correctos, transparentes y reproducibles**, y presentó [commons](https://posit-dev.github.io/commons/): el agente usa primero código confiable validado por el equipo de datos, y cada respuesta indica qué tan confiable es. En Positron se destacaron el soporte políglota (R, Python y SQL), los notebooks de Quarto y los agentes de IA con contexto del entorno. También se presentó [Quarto Hub](https://quarto-dev.github.io/quarto-hub/) y se premió a los ganadores de los [Posit Impact Awards](https://posit.co/blog/2026-posit-impact-awards).
 
-[Sitio de useR!2027](https://user2027.r-project.org/) · [Anuncio en LinkedIn](https://www.linkedin.com/posts/user-conf_user2027-rstats-datascience-activity-7480933120125353984-Cz2x)
+[Takeaways de Positron](https://posit.co/blog/positron-at-posit-conf-2026) · [Keynote anotada](https://opensource.posit.co/blog/2026-10-09_ai-newsletter/)
 :::
+
+
+::: {.noticia}
+**[V Congreso y XVI Jornadas de Usuarios de R (Tenerife)](https://eventos.ull.es/152998/detail/v-congreso-y-xvi-jornadas-de-usuarios-de-r-2026.html)**
+
+![](img/tenerife.jpg){.imagen-derecha}
+
+Se realizó en el Campus de Anchieta de la Universidad de La Laguna, y reunió a la comunidad hispanohablante que usa R para análisis de datos, investigación e innovación, con ponencias, talleres y sesiones paralelas. La inscripción presencial tenía un cupo de 100 plazas, y hubo un concurso de abstracts con premios al mejor trabajo, al mejor de un autor menor de 30 años y al mejor con datos de Canarias.
+
+[Sitio del evento](https://eventos.ull.es/152998/detail/v-congreso-y-xvi-jornadas-de-usuarios-de-r-2026.html) · [Comunidad R Hispano en X](https://x.com/R_Hisp)
+:::
+
+::: {.noticia}
+**LatinR 2026**
+
+![](img/latinr.jpg){.imagen-derecha}
+
+*La novena edición volvió a ser presencial, en Medellín, Colimbia*
+
+La conferencia latinoamericana sobre uso de R en I+D se realizó del 11 al 13 de noviembre en la Universidad de Antioquia, Medellín, Colombia. Fue la primera edición presencial desde 2023, tras las versiones virtuales de 2024 y 2025. El programa incluyó tutoriales, charlas y sesiones de diálogo con presentadores, con temas como aplicaciones en academia e industria, machine learning e inteligencia artificial, visualización y investigación reproducible. 
+
+Incluyó keynotes de Nic Crane, Emil Hvitfeldt, y Mauricio Gómez Ardila.
+
+[Sitio de LatinR](https://latinr.org/) · [Keynote speakers](https://latinr.org/blog/es/2026-10-10-keynotes.html) · [Programa detallado](https://latinr.org/cronograma/programa/detallado.html)
+:::
+
+
+### Próximos
+
 
 ::: {.noticia}
 **Hackatón RSE 2027**
@@ -272,52 +333,16 @@ Hackatón para conocer el trabajo de los ingenieros de software de investigació
 :::
 
 
-### Pasados
-
 ::: {.noticia}
-**Posit::conf 2026**
+**useR!2027 en Santiago de Chile**
 
-![Posit::conf 2026 en Houston](img/positconf2026.png){.imagen-derecha}
+![](img/user2027.jpg){.imagen-derecha}
 
-Se presentaron [commons](https://posit-dev.github.io/commons/), Quarto Hub (edición colaborativa de proyectos Quarto) y los ocho ganadores de los [Posit Impact Awards](https://posit.co/blog/2026-posit-impact-awards).
+*Del 20 al 23 de julio de 2027, en el Centro de Extensión UC*
 
-[Takeaways de Positron](https://posit.co/blog/positron-at-posit-conf-2026)
-:::
+[useR!](https://user2027.r-project.org/) es la **conferencia anual de la comunidad de R**, y en 2027 llega por primera vez a Sudamérica, a Santiago de Chile, y coincide con la **décima edición de [LatinR](https://latinr.org/)**. 
 
-::: {.noticia}
-**R+AI 2026**
+_Fechas clave:_ el **llamado a propuestas** abre el 15 de diciembre de 2026 y cierra el 30 de enero de 2027, y el **registro** abre el 15 de marzo.
 
-![Imagen de R+AI 2026](img/rplusai.jpg){.imagen-derecha}
-
-*Conferencia del [R Consortium](https://r-consortium.org/) sobre R e inteligencia artificial, 10 y 11 de noviembre, en línea*
-
-Trató aprendizaje automático y modelos de lenguaje en R, herramientas de programación asistida por IA, despliegues en la industria e investigación en IA responsable. Las keynotes fueron de Andrew Heiss y Mine Çetinkaya-Rundel, y las charlas quedaron grabadas en el canal de YouTube del R Consortium.
-
-[Sitio de R+AI 2026](https://rconsortium.github.io/RplusAI_website/)
-:::
-
-::: {.noticia}
-**[V Congreso y XVI Jornadas de Usuarios de R (Tenerife)](https://eventos.ull.es/152998/detail/v-congreso-y-xvi-jornadas-de-usuarios-de-r-2026.html)**
-
-![Encabezado del V Congreso y XVI Jornadas de Usuarios de R](img/tenerife.jpg){.imagen-derecha}
-
-*Entre el 25 y el 27 de noviembre*
-
-El congreso reúne en San Cristóbal de La Laguna, en el Campus de Anchieta de la Universidad de La Laguna, a la comunidad hispanohablante que usa R para análisis de datos, investigación e innovación. Incluye ponencias, talleres, sesiones paralelas y espacios de networking. La jornada del miércoles 25 tiene talleres divulgativos y la sesión inaugural, mientras que el jueves y el viernes se reparten ponencias plenarias, comunicaciones y talleres.
-
-La inscripción presencial, con cupo limitado a 100 plazas, estuvo abierta hasta el 9 de noviembre, con precios especiales para estudiantes y miembros de R Hispano. También hubo un concurso de abstracts con premios al mejor trabajo, al mejor de un autor menor de 30 años y al mejor con datos de Canarias.
-
-[Sitio del evento](https://eventos.ull.es/152998/detail/v-congreso-y-xvi-jornadas-de-usuarios-de-r-2026.html) · [Comunidad R Hispano en X](https://x.com/R_Hisp)
-:::
-
-::: {.noticia}
-**LatinR 2026**
-
-![Conferencias de R](img/latinr.jpg){.imagen-derecha}
-
-*La novena edición volvió a ser presencial, en Medellín*
-
-La conferencia latinoamericana sobre uso de R en I+D se realizó del 11 al 13 de noviembre en la Universidad de Antioquia, Medellín, Colombia. Fue la primera edición presencial desde 2023, tras las versiones virtuales de 2024 y 2025. El programa incluyó tutoriales, charlas y sesiones de diálogo con presentadores, con temas como aplicaciones en academia e industria, machine learning e inteligencia artificial, visualización y investigación reproducible. Las charlas se presentaron en español, portugués e inglés.
-
-[Sitio de LatinR](https://latinr.org/) · [Programa detallado](https://latinr.org/cronograma/programa/detallado.html)
+[Sitio de useR!2027](https://user2027.r-project.org/) · [Anuncio en LinkedIn](https://www.linkedin.com/posts/user-conf_user2027-rstats-datascience-activity-7480933120125353984-Cz2x)
 :::

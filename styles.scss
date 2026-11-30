@@ -90,7 +90,8 @@ img {
 /* css styles */
 
 h1, h2, h3, h4, h5 {
-      color: $secondary !important;
+  color: $secondary !important;
+  margin-top: 1.8rem;
 }
 
 h4 {
@@ -319,4 +320,10 @@ img.imagen-derecha {
     max-width: 200px;
     margin: 0 auto 12px auto;
   }
+}
+
+
+.sidebar nav[role=doc-toc]>ul a {
+border-left: 1px solid #e6d0d9;
+padding-left: .6rem;
 }
