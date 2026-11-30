@@ -44,6 +44,15 @@
 <p><em>Posit AI</em> pasó a llamarse <a href="https://posit.co/blog/posit-ai-now-posit-ai-pass">Posit AI Pass</a>. Es un servicio que te permite usar distintos modelos de IA (como Claude y modelos de pesos abiertos como GLM 5.3 y Kimi K3) directamente en RStudio. De todas formas, Posit Assistant también funciona con tu propio proveedor de modelos, sin necesidad del Pass.</p>
 <p><a href="https://posit.co/blog/posit-ai-now-posit-ai-pass">Anuncio</a></p>
 </div>
+<div id="quarto-hub" class="noticia">
+<p><strong>Quarto Hub y Quarto 2</strong></p>
+<p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/quarto_hub.png" class="imagen-derecha img-fluid"></p>
+<p><em>Editor colaborativo de Quarto en el navegador, sobre un nuevo motor escrito en Rust</em></p>
+<p><a href="https://quarto-dev.github.io/quarto-hub/">Quarto Hub</a> es un editor de Quarto en el navegador que <strong>renderiza mientras escribes</strong>. Puedes editar el código <code>.qmd</code> o directamente la página renderizada, y compartir un enlace para que otras personas (o agentes de IA) editen en vivo, sin necesitar cuenta ni Quarto instalado.</p>
+<p>Por ahora es un <strong>servicio experimental</strong> solo con invitación; más adelante se sumará la ejecución remota de código (R, Python y Julia).</p>
+<p>Funciona gracias a <strong>Quarto 2</strong>, el motor de Quarto reescrito en Rust, más de un orden de magnitud más rápido que Quarto 1 y lo bastante pequeño para correr en el navegador.</p>
+<p><a href="https://quarto-dev.github.io/quarto-hub/">Sitio de Quarto Hub</a> · <a href="https://quarto-dev.github.io/q2/">Sitio web de Quarto 2</a></p>
+</div>
 </section>
 <section id="inteligencia-artificial" class="level2">
 <h2 class="anchored" data-anchor-id="inteligencia-artificial">Inteligencia artificial</h2>
@@ -77,14 +86,9 @@
 </div>
 <div class="noticia">
 <p><strong>R+AI 2026</strong></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/rplusai.jpg" class="imagen-derecha img-fluid figure-img"></p>
-<figcaption>Imagen de R+AI 2026</figcaption>
-</figure>
-</div>
-<p><em>Conferencia del <a href="https://r-consortium.org/">R Consortium</a> sobre R e inteligencia artificial, 10 y 11 de noviembre, en línea</em></p>
-<p>Trató aprendizaje automático y modelos de lenguaje en R, herramientas de programación asistida por IA, despliegues en la industria e investigación en IA responsable. Las keynotes fueron de Andrew Heiss y Mine Çetinkaya-Rundel, y las charlas quedaron grabadas en el canal de YouTube del R Consortium.</p>
+<p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/rplusai.jpg" class="imagen-derecha img-fluid"></p>
+<p>La <a href="https://rconsortium.github.io/RplusAI_website/">conferencia enfocada en inteligencia artificial</a> trató aprendizaje automático y modelos de lenguaje en R, herramientas de programación asistida por IA, despliegues en la industria e investigación en IA responsable.</p>
+<p>Las charlas quedaron grabadas en el <a href="https://www.youtube.com/@RConsortium">canal de YouTube del R Consortium</a>.</p>
 <p><a href="https://rconsortium.github.io/RplusAI_website/">Sitio de R+AI 2026</a></p>
 </div>
 </section>
@@ -196,7 +200,7 @@
 <p><strong>Posit::conf 2026</strong></p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/positconf2026.png" class="imagen-derecha img-fluid"></p>
 <p><em>La conferencia anual de Posit, con foco en IA y en Positron</em></p>
-<p>La keynote del equipo de IA de Posit trató sobre cómo construir agentes de datos <strong>correctos, transparentes y reproducibles</strong>, y presentó <a href="https://posit-dev.github.io/commons/">commons</a>: el agente usa primero código confiable validado por el equipo de datos, y cada respuesta indica qué tan confiable es. En Positron se destacaron el soporte políglota (R, Python y SQL), los notebooks de Quarto y los agentes de IA con contexto del entorno. También se presentó <a href="https://quarto-dev.github.io/quarto-hub/">Quarto Hub</a> y se premió a los ganadores de los <a href="https://posit.co/blog/2026-posit-impact-awards">Posit Impact Awards</a>.</p>
+<p>La keynote del equipo de IA de Posit trató sobre cómo construir agentes de datos <strong>correctos, transparentes y reproducibles</strong>, y presentó <a href="https://posit-dev.github.io/commons/">commons</a>: el agente usa primero código confiable validado por el equipo de datos, y cada respuesta indica qué tan confiable es. En Positron se destacaron el soporte políglota (R, Python y SQL), los notebooks de Quarto y los agentes de IA con contexto del entorno. También se presentó Quarto Hub y se premió a los ganadores de los <a href="https://posit.co/blog/2026-posit-impact-awards">Posit Impact Awards</a>.</p>
 <p><a href="https://posit.co/blog/positron-at-posit-conf-2026">Takeaways de Positron</a> · <a href="https://opensource.posit.co/blog/2026-10-09_ai-newsletter/">Keynote anotada</a></p>
 </div>
 <div class="noticia">
