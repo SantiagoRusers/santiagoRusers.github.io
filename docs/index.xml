@@ -38,12 +38,6 @@
 <p>RStudio ahora trae <a href="https://github.com/r-lib/rig">rig</a> incorporado, que permite <strong>cambiar entre versiones de R</strong>. Si el proyecto (por ejemplo, vía <a href="https://rstudio.github.io/renv/"><code>renv</code></a>) pide otra versión de R, ErStudio avisa y ofrece instalar esa versión de R y cambiarse a ella.</p>
 <p><a href="https://opensource.posit.co/blog/2026-10-15_rig-0-11-0-part-three/">Blog post sobre rig 0.11.0</a> · <a href="https://github.com/r-lib/rig">Repositorio de rig</a></p>
 </div>
-<div class="noticia">
-<p><strong>Posit AI Pass</strong></p>
-<p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/posit_ai_pass.jpg" class="imagen-derecha img-fluid"></p>
-<p><em>Posit AI</em> pasó a llamarse <a href="https://posit.co/blog/posit-ai-now-posit-ai-pass">Posit AI Pass</a>. Es un servicio que te permite usar distintos modelos de IA (como Claude y modelos de pesos abiertos como GLM 5.3 y Kimi K3) directamente en RStudio. De todas formas, Posit Assistant también funciona con tu propio proveedor de modelos, sin necesidad del Pass.</p>
-<p><a href="https://posit.co/blog/posit-ai-now-posit-ai-pass">Anuncio</a></p>
-</div>
 <div id="quarto-hub" class="noticia">
 <p><strong>Quarto Hub y Quarto 2</strong></p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/quarto_hub.png" class="imagen-derecha img-fluid"></p>
@@ -71,16 +65,22 @@
 <p><a href="https://opensource.posit.co/blog/2026-10-09_ai-newsletter/">Resumen de la presentación en <code>posit::conf(2026)</code></a></p>
 </div>
 <div class="noticia">
+<p><strong>Posit AI Pass</strong></p>
+<p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/posit_ai_pass.jpg" class="imagen-derecha img-fluid"></p>
+<p><em>Posit AI</em> pasó a llamarse <a href="https://posit.co/blog/posit-ai-now-posit-ai-pass">Posit AI Pass</a>. Es un servicio que te permite usar distintos modelos de IA (como Claude y modelos de pesos abiertos como GLM 5.3 y Kimi K3) directamente en RStudio. De todas formas, Posit Assistant también funciona con tu propio proveedor de modelos, sin necesidad del Pass.</p>
+<p><a href="https://posit.co/blog/posit-ai-now-posit-ai-pass">Anuncio</a></p>
+</div>
+<div class="noticia">
 <p><strong>Actualizaciones de Posit Assistant</strong></p>
-<p>Posit Assistant, el asistente de IA para analizar datos y programar dentro de RStudio y Positron, ha lanzado versiones casi semanales. Algunas de las novedades más relevantes:</p>
+<p><a href="https://assistant.posit.co">Posit Assistant</a>, el asistente de IA para analizar datos y programar dentro de RStudio y Positron, lanza versiones casi semanales. Novedades principales:</p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/posit_assistant.png" class="imagen-derecha img-fluid"></p>
 <ul>
-<li><strong>Modo Auto por defecto</strong>: un clasificador de IA revisa cada acción del agente y aprueba las seguras, mostrando el motivo de su decisión, para implementar cambios más rápido. También hay modo de solo lectura (<code>/readonly</code>) y un sandbox para comandos de shell.</li>
-<li><strong>Creación de subagentes</strong>: delega exploración y tareas simples a modelos más baratos, con costo y uso de tokens visibles en cada turno.</li>
-<li><strong>Usabilidad</strong>: conversaciones en pestañas y ventanas propias, búsqueda dentro de conversaciones (incluyendo bloques de código), y mejoras de rendimiento en conversaciones largas.</li>
-<li><strong>Tareas en segundo plano</strong>: el código en R, Python y shell puede correr en segundo plano, y si un comando pasa de 30 segundos se mueve solo.</li>
-<li><strong>Más modelos en Posit AI Pass</strong>: Claude, GPT, Gemini, Kimi, DeepSeek y GLM. También soporta Amazon Bedrock, Snowflake Cortex, Databricks, Google Vertex, OpenRouter, Ollama o LM Studio, además de motores de agentes como Claude Agent, Codex y GitHub Copilot.</li>
-<li><strong>Ecosistema</strong>: soporte de servidores MCP con OAuth, plugins con <em>skills</em>, ganchos (<em>hooks</em>) configurables, y controles de administración para organizaciones.</li>
+<li><strong>Modo Auto por defecto</strong>: un clasificador de IA aprueba las acciones seguras del agente y explica su decisión. También hay modo de solo lectura (<code>/readonly</code>) y un sandbox para comandos de shell.</li>
+<li><strong>Subagentes</strong>: delegan tareas simples a modelos más baratos, con el costo visible en cada turno.</li>
+<li><strong>Usabilidad</strong>: conversaciones en pestañas y ventanas propias, y búsqueda dentro de ellas.</li>
+<li><strong>Segundo plano</strong>: el código en R, Python y shell puede correr en segundo plano.</li>
+<li><strong>Más modelos</strong>: Posit AI Pass suma Claude, GPT, Gemini, Kimi, DeepSeek y GLM, y se soportan otros proveedores como Bedrock, Ollama o GitHub Copilot.</li>
+<li><strong>Ecosistema</strong>: servidores MCP con OAuth, plugins con <em>skills</em>, <em>hooks</em> y controles de administración.</li>
 </ul>
 <p><a href="https://assistant.posit.co/release-notes/">Notas de la versión</a></p>
 </div>
@@ -92,8 +92,8 @@
 <p><a href="https://rconsortium.github.io/RplusAI_website/">Sitio de R+AI 2026</a></p>
 </div>
 </section>
-<section id="shiny" class="level2">
-<h2 class="anchored" data-anchor-id="shiny">Shiny</h2>
+<section id="aplicaciones-shiny" class="level2">
+<h2 class="anchored" data-anchor-id="aplicaciones-shiny">Aplicaciones Shiny</h2>
 <div class="noticia">
 <p><strong>Actualización de Shiny</strong></p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/shiny.jpg" class="imagen-derecha img-fluid"></p>
@@ -117,30 +117,30 @@
 <p><a href="https://posit.co/blog/migrating-connect-cloud-posits-unified-publishing-solution">Anuncio</a> · <a href="https://docs.posit.co/connect-cloud/user/shinyapps-migration.html">Guía de migración</a></p>
 </div>
 </section>
-<section id="paquetes" class="level2">
-<h2 class="anchored" data-anchor-id="paquetes">Paquetes</h2>
+<section id="paquetes-de-r" class="level2">
+<h2 class="anchored" data-anchor-id="paquetes-de-r">Paquetes de R</h2>
 <div class="noticia">
 <p><strong>dplyr 1.2.0</strong></p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/dplyr.png" class="imagen-derecha img-fluid"></p>
-<p>La actualización de <code>dplyr</code> agrega <code>filter_out()</code>, el complemento de <code>filter()</code>, los helpers <code>when_any()</code> y <code>when_all()</code>, y <code>recode_values()</code> y <code>replace_values()</code>.</p>
+<p>La <a href="https://tidyverse.org/blog/2026/02/dplyr-1-2-0/">actualización de <code>dplyr</code></a> agrega <code>filter_out()</code>, el complemento de <code>filter()</code>, los helpers <code>when_any()</code> y <code>when_all()</code>, y <code>recode_values()</code> y <code>replace_values()</code>.</p>
 <p>Además, <code>if_else()</code> y <code>case_when()</code> quedaron hasta 30 veces más rápidas.</p>
-<p><a href="https://tidyverse.org/blog/2026/02/dplyr-1-2-0/">Blog</a> · <a href="https://dplyr.tidyverse.org/">Sitio de dplyr</a></p>
+<p><a href="https://tidyverse.org/blog/2026/02/dplyr-1-2-0/">Post sobre la actualización</a> · <a href="https://dplyr.tidyverse.org/">Sitio de dplyr</a></p>
 </div>
 <div class="noticia">
 <p><strong>mizu 0.1.0 llega a CRAN</strong></p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/mizu.png" class="imagen-derecha img-fluid"></p>
 <p><em>Paralelismo y asincronía con memoria compartida en una sola máquina</em></p>
 <p><code>mizu</code> es un paquete de R para ejecutar tareas en paralelo y de forma asíncrona en un mismo equipo. En vez de serializar cada tarea y cada resultado por sockets, escribe los datos una vez en memoria compartida y los workers los leen sin copiarlos.</p>
-<p>Según las mediciones de sus autores, el ida y vuelta de una tarea trivial baja de unos 100 µs con <a href="https://mirai.r-lib.org">mirai</a> a 0.8 µs, y vectores, data frames y tablas Arrow se pasan sin copia, incluso entre R y Python.</p>
+<p>Según las mediciones de sus autores, el ida y vuelta de una tarea trivial baja de unos 100 µs con <a href="https://mirai.r-lib.org"><code>mirai</code></a> a 0.8 µs, y vectores, data frames y tablas Arrow se pasan sin copia, incluso entre R y Python.</p>
 <p>Opera junto a otros dos paquetes del mismo autor, <a href="https://shikokuchuo.net">Charlie Gao</a>:</p>
 <ul>
-<li><strong><a href="https://mirai.r-lib.org">mirai</a></strong> reparte tareas entre procesos y, a diferencia de mizu, también puede usar otras máquinas de la red, un clúster HPC o la nube. Por eso el autor aclara que mizu no lo reemplaza.</li>
-<li><strong><a href="https://coro.r-lib.org/">coro</a></strong> trae corrutinas a R: funciones <code>async()</code> con <code>await()</code>, basadas en el sistema de <a href="https://rstudio.github.io/promises/">promises</a>, y generadores con <code>yield()</code>. Es útil para escribir código asíncrono o iterativo sin callbacks.</li>
+<li><strong><a href="https://mirai.r-lib.org"><code>mirai</code></a></strong> reparte tareas entre procesos y, a diferencia de <code>mizu</code>, también puede usar otras máquinas de la red, un clúster HPC o la nube. Por eso el autor aclara que <code>mizu</code> no lo reemplaza.</li>
+<li><strong><a href="https://coro.r-lib.org/"><code>coro</code></a></strong> trae corrutinas a R: funciones <code>async()</code> con <code>await()</code>, basadas en el sistema de <a href="https://rstudio.github.io/promises/">promises</a>, y generadores con <code>yield()</code>. Es útil para escribir código asíncrono o iterativo sin callbacks.</li>
 </ul>
 <p><a href="https://opensource.posit.co/blog/2026-11-05_mizu-0-1-0/">Anuncio de lanzamiento</a> · <a href="https://shikokuchuo.net/mizu/">Sitio del paquete</a></p>
 </div>
 <div class="noticia">
-<p><strong>S7 1.0.0 llega a CRAN</strong></p>
+<p><strong>Lanzamiento de S7 1.0</strong></p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/s7.jpg" class="imagen-derecha img-fluid"></p>
 <p><em>El sistema OOP pensado como sucesor de S3 y S4</em></p>
 <p><a href="https://opensource.posit.co/blog/2026-11-20_s7-1-0-0/">S7 1.0.0 llegó a CRAN el 19 de noviembre</a>. Lo diseñó el grupo de trabajo de <a href="https://es.wikipedia.org/wiki/Programación_orientada_a_objetos"><em>programación orientada a objetos</em></a> del <a href="https://r-consortium.org/">R Consortium</a>, con representantes de <a href="https://www.r-project.org/contributors.html">R-Core</a>, <a href="https://www.bioconductor.org/">Bioconductor</a> y <a href="https://www.tidyverse.org/">tidyverse</a>/<a href="https://posit.co/">Posit</a>. Requiere R 4.2.0, y entre los paquetes que ya lo usan están <code>ggplot2</code>, <code>ellmer</code>, <code>vitals</code> y <code>shinychat</code>.</p>
@@ -176,8 +176,8 @@
 <p><a href="https://coatless-wasm.github.io/webrarian/">Sitio web del paquete</a> · <a href="https://github.com/coatless-wasm/webrarian">GitHub</a> · <a href="https://blog.thecoatlessprofessor.com/posts/introducing-webrarian/">Anuncio</a></p>
 </div>
 </section>
-<section id="comunidad" class="level2">
-<h2 class="anchored" data-anchor-id="comunidad">Comunidad</h2>
+<section id="comunidad-de-r" class="level2">
+<h2 class="anchored" data-anchor-id="comunidad-de-r">Comunidad de R</h2>
 <div class="noticia">
 <p><strong>Posit Impact: Paulo Villarroel</strong></p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/posit_impact.png.webp" class="imagen-derecha img-fluid"></p>
@@ -192,16 +192,23 @@
 <p><a href="https://ropensci.org/es/blog/2026/11/20/hackear-latinr2026/">Crónica de rOpenSci</a> · <a href="https://latinr.org/">LatinR</a></p>
 </div>
 </section>
-<section id="eventos" class="level2">
-<h2 class="anchored" data-anchor-id="eventos">Eventos</h2>
-<section id="pasados" class="level3">
-<h3 class="anchored" data-anchor-id="pasados">Pasados</h3>
+<section id="eventos-sobre-r" class="level2">
+<h2 class="anchored" data-anchor-id="eventos-sobre-r">Eventos sobre R</h2>
+<section id="eventos-pasados" class="level3">
+<h3 class="anchored" data-anchor-id="eventos-pasados">Eventos pasados</h3>
 <div class="noticia">
 <p><strong>Posit::conf 2026</strong></p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/positconf2026.png" class="imagen-derecha img-fluid"></p>
 <p><em>La conferencia anual de Posit, con foco en IA y en Positron</em></p>
 <p>La keynote del equipo de IA de Posit trató sobre cómo construir agentes de datos <strong>correctos, transparentes y reproducibles</strong>, y presentó <a href="https://posit-dev.github.io/commons/">commons</a>: el agente usa primero código confiable validado por el equipo de datos, y cada respuesta indica qué tan confiable es. En Positron se destacaron el soporte políglota (R, Python y SQL), los notebooks de Quarto y los agentes de IA con contexto del entorno. También se presentó Quarto Hub y se premió a los ganadores de los <a href="https://posit.co/blog/2026-posit-impact-awards">Posit Impact Awards</a>.</p>
 <p><a href="https://posit.co/blog/positron-at-posit-conf-2026">Takeaways de Positron</a> · <a href="https://opensource.posit.co/blog/2026-10-09_ai-newsletter/">Keynote anotada</a></p>
+</div>
+<div class="noticia">
+<p><strong>R+AI 2026</strong></p>
+<p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/rplusai.jpg" class="imagen-derecha img-fluid"></p>
+<p>La <a href="https://rconsortium.github.io/RplusAI_website/">conferencia enfocada en inteligencia artificial</a> trató aprendizaje automático y modelos de lenguaje en R, herramientas de programación asistida por IA, despliegues en la industria e investigación en IA responsable.</p>
+<p>Las charlas quedaron grabadas en el <a href="https://www.youtube.com/@RConsortium">canal de YouTube del R Consortium</a>.</p>
+<p><a href="https://rconsortium.github.io/RplusAI_website/">Sitio de R+AI 2026</a></p>
 </div>
 <div class="noticia">
 <p><strong><a href="https://eventos.ull.es/152998/detail/v-congreso-y-xvi-jornadas-de-usuarios-de-r-2026.html">V Congreso y XVI Jornadas de Usuarios de R (Tenerife)</a></strong></p>
@@ -218,8 +225,8 @@
 <p><a href="https://latinr.org/">Sitio de LatinR</a> · <a href="https://latinr.org/blog/es/2026-10-10-keynotes.html">Keynote speakers</a> · <a href="https://latinr.org/cronograma/programa/detallado.html">Programa detallado</a></p>
 </div>
 </section>
-<section id="próximos" class="level3">
-<h3 class="anchored" data-anchor-id="próximos">Próximos</h3>
+<section id="eventos-próximos" class="level3">
+<h3 class="anchored" data-anchor-id="eventos-próximos">Eventos próximos</h3>
 <div class="noticia">
 <p><strong>Hackatón RSE 2027</strong></p>
 <div class="quarto-figure quarto-figure-center">
