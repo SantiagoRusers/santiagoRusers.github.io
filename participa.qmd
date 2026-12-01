@@ -6,11 +6,11 @@ format: html
 
 #### Súmate a las reuniones de la comunidad de usuarias y usuarios de R en Santiago
 
-{{< fa calendar-day size=2x >}} Estas reuniones serán **mensuales** y abiertas a **personas que usen R de forma regular**.
+{{< fa calendar-day size=2x >}} Estas reuniones serán **mensuales** y abiertas a **personas que usen R de forma regular** o estén aprendiendo a usar R.
 
-{{< fa map size=2x >}} Si bien el grupo de usuarixs se concentra en **Santiago de Chile**, pueden participar personas de cualquier región del país!
+{{< fa map size=2x >}} Si bien el grupo de usuarixs se concentra en **Santiago de Chile**, pueden participar personas de **cualquier región** del país!
 
-{{< fa laptop-code size=2x >}} El objetivo es **crear comunidad**, conocer lo que estamos haciendo, y compartir aprendizajes! 
+{{< fa laptop-code size=2x >}} El objetivo es **crear comunidad** en torno a los datos y la programación, conocer lo que estamos haciendo, y compartir aprendizajes! 
 
 - En cada reunión podremos **compartir algo que estemos haciendo con R,** como proyectos de investigación, visualizaciones de datos, aplicaciones, paquetes, y más!
 - También podremos plantear **preguntas** para ayudarnos entre nosotrxs.
@@ -18,7 +18,6 @@ format: html
 
 {{< fa video size=2x >}} Las reuniones serán por **videoconferencia**, pero no descartamos futuras reuniones presenciales!
 
-{{< fa triangle-exclamation size=2x >}} Se trata de un **espacio seguro** e **inclusivo**, donde no se tolerará ningún tipo de discriminación o acoso. [Revisa el código de conducta.](https://ropensci.org/es/código-de-conducta/)
 
 <!---
 Si te interesa participar, inscríbete a continuación:
@@ -46,43 +45,48 @@ target = "_blank">
 
 La siguiente reunión del grupo será el:
 
-- [**30 de noviembre** de 2026, 19:30 hrs. (Santiago)](/posts/reunion_noviembre_2026/)
+- [**28 de diciembre** de 2026, 19:30 hrs. (Santiago)](/posts/reunion_diciembre_2026/)
 
-:::{.boton}
-<a href = "https://us06web.zoom.us/j/82298315134?pwd=O0n3rEcPNaH0J8jXTusBfv8rBybAeE.1" 
-target = "_blank">
-{{< fa video size=2x >}} Conectarse por Zoom
-</a>
-:::
+<!-- :::{.boton} -->
+<!-- <a href = "https://us06web.zoom.us/j/82298315134?pwd=O0n3rEcPNaH0J8jXTusBfv8rBybAeE.1"  -->
+<!-- target = "_blank"> -->
+<!-- {{< fa video size=2x >}} Conectarse por Zoom -->
+<!-- </a> -->
+<!-- ::: -->
 
-<!-- botón de google calendar --->
-:::{.boton}
-<a href = "https://calendar.app.google/HDmNKMTkjNtbBWVE8" 
-target = "_blank">
-{{< fa calendar size=2x >}} Agregar a Google Calendar
-</a>
-:::
+<!-- <!-- botón de google calendar ---> 
+<!-- :::{.boton} -->
+<!-- <a href = "https://calendar.app.google/HDmNKMTkjNtbBWVE8"  -->
+<!-- target = "_blank"> -->
+<!-- {{< fa calendar size=2x >}} Agregar a Google Calendar -->
+<!-- </a> -->
+<!-- ::: -->
 
 <!-- botón de descargar calendario --->
 
 ```{r calendario}
 #| echo: false
+#| eval: false
+
 source(here::here("R/crear_ics.R"))
 
 ics <- crear_ics(
   inicio = "2026-11-30 19:30",
   zoom = "https://us06web.zoom.us/j/82298315134?pwd=O0n3rEcPNaH0J8jXTusBfv8rBybAeE.1"
 )
+
+# :::{.boton}
+# <a href = "`r ics`" download = "`r ics`" type = "text/calendar">
+# {{< fa calendar-plus size=2x >}} Agregar a Calendario</a>
+# :::
+
 ```
 
-:::{.boton}
-<a href = "`r ics`" download = "`r ics`" type = "text/calendar">
-{{< fa calendar-plus size=2x >}} Agregar a Calendario</a>
-:::
 
 
-### Reuniones siguientes:
-- **28 de diciembre** de 2026, 19:30 hrs. (Santiago), online
+
+<!-- ### Reuniones siguientes: -->
+<!-- - **28 de diciembre** de 2026, 19:30 hrs. (Santiago), online -->
 
 Nos puedes ayudar difundiendo la iniciativa [en LinkedIn {{< fa brands linkedin >}}](https://www.linkedin.com/company/santiagorusers) y en [Twitter/X {{< fa brands twitter >}}](https://twitter.com/santiagoRusers).
 
@@ -91,10 +95,15 @@ En el intertanto, podemos [conversar por Slack! {{< fa brands slack >}}](https:/
 :::{style="opacity: 0.5;"}
 
 ### Reuniones pasadas:
+- [30 de noviembre de 2026, 19:30 hrs. (Santiago), online](/posts/2026-11-30/)
 - [26 de agosto de 2026, 19:30 hrs. (Santiago), online](/posts/2026-08-26/)
 - [29 de julio de 2026, 19:30 hrs. (Santiago), online](/posts/tutorial_quarto_blog/)
 - [27 de mayo de 2026, 19:30 hrs. (Santiago), online](/posts/2026-05-27/)
 - [28 de abril de 2026, 19:30 hrs. (Santiago), online](/posts/2026-04-28/)
 - [18 de marzo de 2026, 19:30 hrs. (Santiago), online](/posts/2026-03-18/)
-
 :::
+
+
+----
+
+{{< fa triangle-exclamation size=2x >}} Recuersa que se trata de un **espacio seguro** e **inclusivo**, donde no se tolerará ningún tipo de discriminación o acoso. [Revisa el código de conducta.](https://ropensci.org/es/código-de-conducta/)
