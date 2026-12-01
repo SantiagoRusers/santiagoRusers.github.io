@@ -346,10 +346,10 @@ Incluyó keynotes de Nic Crane, Emil Hvitfeldt, y Mauricio Gómez Ardila.
 ### Eventos próximos
 
 
-::: {.noticia}
+::: {.noticia #hackaton}
 **Hackatón RSE 2027**
 
-![Logo de RSE Chile](img/hackaton_rse.png){.imagen-derecha}
+![](img/hackaton_rse.png){.imagen-derecha}
 
 *Santiago de Chile, del 12 al 14 de enero de 2027, Campus San Joaquín (UC)*
 
@@ -361,7 +361,7 @@ Hackatón para conocer el trabajo de los ingenieros de software de investigació
 :::
 
 
-::: {.noticia}
+::: {.noticia #user}
 **useR!2027 en Santiago de Chile**
 
 ![](img/user2027.jpg){.imagen-derecha}

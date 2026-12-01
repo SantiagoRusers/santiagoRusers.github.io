@@ -10,7 +10,33 @@
 <atom:link href="https://santiagoRusers.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>Sitio web de la comunidad de usuarias y usuarios de R en Santiago de Chile</description>
 <generator>quarto-1.9.37</generator>
-<lastBuildDate>Fri, 27 Nov 2026 03:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 03:00:00 GMT</lastBuildDate>
+<item>
+  <title>Junta de usuari@s de R: 30 de noviembre, 2026</title>
+  <dc:creator>Grupo de usuari@s de R</dc:creator>
+  <link>https://santiagoRusers.github.io/posts/2026-11-30/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>En esta quinta reunión de usuarias y usuarios de R, fuimos menos que otras veces pero igual la pasamos bien!</p>
+<p>Conversamos sobre nuestras experiencias y trayectorias con el lenguaje. Salieron temas sobre la inteligencia artificial, como las situaciones en que la usamos y las que no, las consecuencias de depender demasiado en ella, su utilidad y limitaciones.</p>
+<p>También comentamos algunas <a href="../../posts/2026-11-27/">novedades recientes en el ecosistema de R</a>, como lanzamiento de paquetes nuevos, eventos pasados, y también eventos que se vienen, como el <a href="../../posts/2026-11-27/#hackaton">Hackatón de ingeniería de software de investigación</a>, y la <a href="../../posts/2026-11-27/#user">conferencia useR!2027 en Santiago de Chile</a>!</p>
+<p><a href="../../participa.html">Nos vemos en la junta del próximo mes</a>, así que <a href="../../about.html">atención a nuestras redes sociales</a> para mantenernos en contacto ✨</p>
+<div class="galeria">
+<p><a href="usuarios_r_chile_2.jpeg" class="lightbox" data-gallery="galeria"><img src="https://santiagoRusers.github.io/posts/2026-11-30/usuarios_r_chile_2.jpeg" class="fotito img-fluid"></a> <a href="usuarios_r_chile_3.jpeg" class="lightbox" data-gallery="galeria"><img src="https://santiagoRusers.github.io/posts/2026-11-30/usuarios_r_chile_3.jpeg" class="fotito img-fluid"></a> <a href="usuarios_r_chile_4.jpeg" class="lightbox" data-gallery="galeria"><img src="https://santiagoRusers.github.io/posts/2026-11-30/usuarios_r_chile_4.jpeg" class="fotito img-fluid"></a></p>
+</div>
+
+
+
+ ]]></description>
+  <category>reuniones</category>
+  <guid>https://santiagoRusers.github.io/posts/2026-11-30/</guid>
+  <pubDate>Mon, 30 Nov 2026 03:00:00 GMT</pubDate>
+  <media:content url="https://santiagoRusers.github.io/posts/2026-11-30/usuarios_r_chile_3.jpeg" medium="image" type="image/jpeg"/>
+</item>
 <item>
   <title>Novedades recientes de R</title>
   <dc:creator>Grupo de Usuari@s de R</dc:creator>
@@ -227,20 +253,15 @@
 </section>
 <section id="eventos-próximos" class="level3">
 <h3 class="anchored" data-anchor-id="eventos-próximos">Eventos próximos</h3>
-<div class="noticia">
+<div id="hackaton" class="noticia">
 <p><strong>Hackatón RSE 2027</strong></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/hackaton_rse.png" class="imagen-derecha img-fluid figure-img"></p>
-<figcaption>Logo de RSE Chile</figcaption>
-</figure>
-</div>
+<p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/hackaton_rse.png" class="imagen-derecha img-fluid"></p>
 <p><em>Santiago de Chile, del 12 al 14 de enero de 2027, Campus San Joaquín (UC)</em></p>
 <p>Hackatón para conocer el trabajo de los ingenieros de software de investigación (RSE, por sus siglas en inglés), es decir, quienes desarrollan y mantienen el software que se usa en la investigación científica. Son mini-proyectos en grupo, dirigidos a estudiantes de postgrado, investigadores postdoctorales y personal técnico, con formación en ciencias, humanidades o ingeniería.</p>
 <p><a href="https://forms.gle/SjrnR4qqJLZsvU1P8">Las postulaciones cierran el viernes 4 de diciembre!</a></p>
 <p><a href="https://charlas-rse-espanol.github.io/hackathon2027santiago/">Sitio de la hackatón</a> · <a href="https://charlas-rse-espanol.github.io/">Charlas RSE en español</a></p>
 </div>
-<div class="noticia">
+<div id="user" class="noticia">
 <p><strong>useR!2027 en Santiago de Chile</strong></p>
 <p><img src="https://santiagoRusers.github.io/posts/2026-11-27/img/user2027.jpg" class="imagen-derecha img-fluid"></p>
 <p><em>Del 20 al 23 de julio de 2027, en el Centro de Extensión UC</em></p>

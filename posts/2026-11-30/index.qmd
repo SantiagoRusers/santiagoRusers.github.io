@@ -1,0 +1,23 @@
+---
+title: "Junta de usuari@s de R: 30 de noviembre, 2026"
+author: "Grupo de usuari@s de R"
+date: "2026-11-30"
+image: "usuarios_r_chile_3.jpeg"
+categories: [reuniones]
+lightbox: true
+description: "Quinta reunión de usuari@s de R de Santiago de Chile"
+---
+
+En esta quinta reunión de usuarias y usuarios de R, fuimos menos que otras veces pero igual la pasamos bien! 
+
+Conversamos sobre nuestras experiencias y trayectorias con el lenguaje. Salieron temas sobre la inteligencia artificial, como las situaciones en que la usamos y las que no, las consecuencias de depender demasiado en ella, su utilidad y limitaciones.
+
+También comentamos algunas [novedades recientes en el ecosistema de R](/posts/2026-11-27/), como lanzamiento de paquetes nuevos, eventos pasados, y también eventos que se vienen, como el [Hackatón de ingeniería de software de investigación](/posts/2026-11-27/#hackaton), y la [conferencia useR!2027 en Santiago de Chile](/posts/2026-11-27/#user)!
+
+[Nos vemos en la junta del próximo mes](/participa.html), así que [atención a nuestras redes sociales](/about.html) para mantenernos en contacto ✨
+
+::: {.galeria}
+![](usuarios_r_chile_2.jpeg){.fotito .lightbox group="galeria"}
+![](usuarios_r_chile_3.jpeg){.fotito .lightbox group="galeria"}
+![](usuarios_r_chile_4.jpeg){.fotito .lightbox group="galeria"}
+:::
