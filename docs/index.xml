@@ -10,7 +10,84 @@
 <atom:link href="https://santiagoRusers.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>Sitio web de la comunidad de usuarias y usuarios de R en Santiago de Chile</description>
 <generator>quarto-1.9.37</generator>
-<lastBuildDate>Mon, 30 Nov 2026 03:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 20 Jan 2027 03:00:00 GMT</lastBuildDate>
+<item>
+  <title>Lanzamiento: Paquetes de R para análisis de datos sociales: votosCL y territorial</title>
+  <dc:creator>Soledad Araya y Bastián Olea</dc:creator>
+  <link>https://santiagoRusers.github.io/posts/taller_enero_2027/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p><img src="https://santiagoRusers.github.io/posts/taller_enero_2027/afiche_taller_enero_2027.png" class="img-fluid"></p>
+<p>Lanzamiento de dos nuevos paquetes de R hechos en Chile: <code>votosCL</code> y <code>territorial</code>! En esta jornada conoceremos los usos de estas herramientas de datos sociales.</p>
+<ul>
+<li><code>votosCL</code>, desarrollado por Soledad Araya, permite acceder a las bases de datos electorales de Chile con facilidad</li>
+<li><code>territorial</code>, desarrollado por Bastián Olea, entrega funciones para limpiar y validar nombres de comunas y regiones del país</li>
+</ul>
+<p>Conéctate a esta reunión abierta para conocer estas novedades, aprender a usarlas con casos prácticos, y saber sobre su proceso de desarrollo dentro del marco del programa de Campeones/as de rOpenSci!</p>
+<section id="taller-de-enero" class="level3">
+<h3 class="anchored" data-anchor-id="taller-de-enero">Taller de enero:</h3>
+<ul>
+<li><strong>20 de enero de 2027, 19:30 hrs.</strong> (Santiago), online</li>
+</ul>
+<!-- :::{.boton} -->
+<!-- <a href = "https://us06web.zoom.us/j/87107671788?pwd=4kPLbSr4ZaWc1HX1XfbMeOWIkrVWah.1" target = "_blank"> -->
+<!--  Conéctate por Zoom -->
+<!-- </a> -->
+<!-- ::: -->
+<!-- botón de google calendar --->
+<!---
+:::{.boton}
+<a href = "https://calendar.app.google/NTxLqdsF71ixHKq59" 
+target = "_blank">
+
+ Agregar a Google Calendar
+
+</a>
+:::
+--->
+<!-- botón de descargar calendario --->
+<!---
+:::{.boton}
+<a href="evento_r_chile.ics" 
+download="evento_r_chile.ics">
+
+ Descargar para Calendario
+
+</a>
+:::
+
+--->
+<p>Nos puedes ayudar difundiendo el aviso de la reunión <a href="https://www.linkedin.com/company/santiagorusers">en LinkedIn <i class="fa-brands fa-linkedin" aria-label="linkedin"></i></a> y en <a href="https://x.com/SantiagoRusers/">Twitter/X <i class="fa-brands fa-twitter" aria-label="twitter"></i></a></p>
+<p>Por mientras, puedes unirte al <strong>chat grupal</strong> para conversar y ayudar a coordinar la reunión!</p>
+<div id="boton" style="padding: 4px; border-radius: 5px; padding-left: 24px; background-color: #6A3274; margin-top: 24px; margin-bottom: 24px;
+width: 320px;">
+<p><a href="https://join.slack.com/t/santiagorusers/shared_invite/zt-3tzmsdyat-gNAUz5mjPij0xFgNLtXeKA" style="text-decoration: none; color: #FDF4F8;" target="_blank"></a></p><a href="https://join.slack.com/t/santiagorusers/shared_invite/zt-3tzmsdyat-gNAUz5mjPij0xFgNLtXeKA" style="text-decoration: none; color: #FDF4F8;" target="_blank">
+<p><i class="fa-brands fa-slack fa-2x" aria-label="slack"></i> Únete al chat grupal en Slack</p>
+</a><p><a href="https://join.slack.com/t/santiagorusers/shared_invite/zt-3tzmsdyat-gNAUz5mjPij0xFgNLtXeKA" style="text-decoration: none; color: #FDF4F8;" target="_blank"></a></p>
+</div>
+<!---
+::: {style="margin-top: 42px;"}
+
+![](reu_santiagorusers_1_afiche.png)
+
+:::
+--->
+<p><em>Recuerda que al participar en las reuniones de la comunidad de usuarias y usuarios de R, estás aceptando el <a href="https://ropensci.org/es/código-de-conducta/">código de conducta</a>, que busca asegurar un espacio seguro e inclusivo para todas las personas.</em></p>
+
+
+</section>
+
+ ]]></description>
+  <category>talleres</category>
+  <category>presentaciones</category>
+  <guid>https://santiagoRusers.github.io/posts/taller_enero_2027/</guid>
+  <pubDate>Wed, 20 Jan 2027 03:00:00 GMT</pubDate>
+  <media:content url="https://santiagoRusers.github.io/posts/taller_enero_2027/afiche_taller_enero_2027.png" medium="image" type="image/png" height="108" width="144"/>
+</item>
 <item>
   <title>Junta de usuari@s de R: 30 de noviembre, 2026</title>
   <dc:creator>Grupo de usuari@s de R</dc:creator>

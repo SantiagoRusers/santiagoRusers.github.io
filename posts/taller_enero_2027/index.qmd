@@ -1,0 +1,104 @@
+---
+title: "Lanzamiento: Paquetes de R para análisis de datos sociales: `votosCL` y `territorial`"
+# subtitle: "Arquitectura y experimentación aplicada de IA en R con {ellmer} y Shiny"
+author: "Soledad Araya y Bastián Olea"
+date: "2027-01-20"
+draft: false
+image: "afiche_taller_enero_2027.png"
+categories: [talleres, presentaciones]
+---
+
+
+![](afiche_taller_enero_2027.png)
+
+Lanzamiento de dos nuevos paquetes de R hechos en Chile: `votosCL` y `territorial`! 
+En esta jornada conoceremos los usos de estas herramientas de datos sociales. 
+
+- `votosCL`, desarrollado por Soledad Araya, permite acceder a las bases de datos electorales de Chile con facilidad
+- `territorial`, desarrollado por Bastián Olea, entrega funciones para limpiar y validar nombres de comunas y regiones del país
+
+Conéctate a esta reunión abierta para conocer estas novedades, aprender a usarlas con casos prácticos, y saber sobre su proceso de desarrollo dentro del marco del programa de Campeones/as de rOpenSci!
+
+### Taller de enero:
+- **20 de enero de 2027, 19:30 hrs.** (Santiago), online
+
+```{r calendario}
+#| echo: false
+#| eval: false
+
+source(here::here("R/crear_ics.R"))
+
+ics <- crear_ics(
+  inicio = "2026-11-30 19:30",
+  titulo = 
+  zoom = "https://us06web.zoom.us/j/82298315134?pwd=O0n3rEcPNaH0J8jXTusBfv8rBybAeE.1"
+)
+
+# :::{.boton}
+# <a href = "`r ics`" download = "`r ics`" type = "text/calendar">
+# {{< fa calendar-plus size=2x >}} Agregar a Calendario</a>
+# :::
+
+```
+
+<!-- :::{.boton} -->
+<!-- <a href = "https://us06web.zoom.us/j/87107671788?pwd=4kPLbSr4ZaWc1HX1XfbMeOWIkrVWah.1" target = "_blank"> -->
+<!-- {{< fa video size=2x >}} Conéctate por Zoom -->
+<!-- </a> -->
+<!-- ::: -->
+
+
+
+<!-- botón de google calendar --->
+<!---
+:::{.boton}
+<a href = "https://calendar.app.google/NTxLqdsF71ixHKq59" 
+target = "_blank">
+
+{{< fa calendar size=2x >}} Agregar a Google Calendar
+
+</a>
+:::
+--->
+
+<!-- botón de descargar calendario --->
+<!---
+:::{.boton}
+<a href="evento_r_chile.ics" 
+download="evento_r_chile.ics">
+
+{{< fa calendar-plus size=2x >}} Descargar para Calendario
+
+</a>
+:::
+
+--->
+
+Nos puedes ayudar difundiendo el aviso de la reunión [en LinkedIn {{< fa brands linkedin >}}](https://www.linkedin.com/company/santiagorusers) y en [Twitter/X {{< fa brands twitter >}}](https://x.com/SantiagoRusers/)
+
+
+
+
+Por mientras, puedes unirte al **chat grupal** para conversar y ayudar a coordinar la reunión!
+
+<div id="boton" style="padding: 4px; border-radius: 5px; padding-left: 24px; background-color: #6A3274; margin-top: 24px; margin-bottom: 24px;
+width: 320px;">
+  <a href = "https://join.slack.com/t/santiagorusers/shared_invite/zt-3tzmsdyat-gNAUz5mjPij0xFgNLtXeKA" 
+  style="text-decoration: none; color: #FDF4F8;" target = "_blank">
+  
+  {{< fa brands slack size=2x >}} Únete al chat grupal en Slack
+    
+  </a>
+</div>
+
+
+<!---
+::: {style="margin-top: 42px;"}
+
+![](reu_santiagorusers_1_afiche.png)
+
+:::
+--->
+
+
+_Recuerda que al participar en las reuniones de la comunidad de usuarias y usuarios de R, estás aceptando el [código de conducta](https://ropensci.org/es/código-de-conducta/), que busca asegurar un espacio seguro e inclusivo para todas las personas._
