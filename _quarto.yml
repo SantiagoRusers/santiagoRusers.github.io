@@ -44,6 +44,7 @@ format:
     mainfont: "Livvic"
     include-in-header: 
       - text: <meta name="google-site-verification" content="6IZLY44JH6r8sFwWW534xMc1YqsV1BPMOvJP6mi6E6Y" />
+      - text: <script data-goatcounter="https://santiagorusers.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 
 
 
