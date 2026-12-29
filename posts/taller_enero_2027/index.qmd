@@ -1,13 +1,12 @@
 ---
-title: "Lanzamiento: Paquetes de R para análisis de datos sociales: `votosCL` y `territorial`"
-# subtitle: "Arquitectura y experimentación aplicada de IA en R con {ellmer} y Shiny"
+title: "Presentación: Paquetes de R para análisis de datos sociales: `votosCL` y `territorial`"
+subtitle: "Aprende a usar dos nuevos paquetes de R desarrollados en Chile!"
 author: "Soledad Araya y Bastián Olea"
 date: "2027-01-20"
 draft: false
 image: "afiche_taller_enero_2027.png"
 categories: [talleres, presentaciones]
 ---
-
 
 ![](afiche_taller_enero_2027.png)
 
@@ -24,14 +23,14 @@ Conéctate a esta reunión abierta para conocer estas novedades, aprender a usar
 
 ```{r calendario}
 #| echo: false
-#| eval: false
+#| eval: true
 
 source(here::here("R/crear_ics.R"))
 
 ics <- crear_ics(
-  inicio = "2026-11-30 19:30",
-  titulo = 
-  zoom = "https://us06web.zoom.us/j/82298315134?pwd=O0n3rEcPNaH0J8jXTusBfv8rBybAeE.1"
+  inicio = "2027-01-20 19:30",
+  titulo = "Presentación: Paquetes de R para análisis de datos sociales",
+  zoom = "https://us06web.zoom.us/j/88161537411?pwd=5WfvQYsj8LzIY6aLXBc7MjcOvhLzxb.1"
 )
 
 # :::{.boton}
@@ -40,42 +39,22 @@ ics <- crear_ics(
 # :::
 
 ```
-
-<!-- :::{.boton} -->
-<!-- <a href = "https://us06web.zoom.us/j/87107671788?pwd=4kPLbSr4ZaWc1HX1XfbMeOWIkrVWah.1" target = "_blank"> -->
-<!-- {{< fa video size=2x >}} Conéctate por Zoom -->
-<!-- </a> -->
-<!-- ::: -->
-
+:::{.boton}
+<a href = "`r ics`" download = "`r ics`" type = "text/calendar">
+{{< fa calendar-plus size=2x >}} Agregar a Calendario</a>
+:::
 
 
 <!-- botón de google calendar --->
-<!---
 :::{.boton}
-<a href = "https://calendar.app.google/NTxLqdsF71ixHKq59" 
+<a href = "https://calendar.app.google/mPyxcVmXf3LHqZdn7"
 target = "_blank">
-
 {{< fa calendar size=2x >}} Agregar a Google Calendar
-
-</a>
-:::
---->
-
-<!-- botón de descargar calendario --->
-<!---
-:::{.boton}
-<a href="evento_r_chile.ics" 
-download="evento_r_chile.ics">
-
-{{< fa calendar-plus size=2x >}} Descargar para Calendario
-
 </a>
 :::
 
---->
 
 Nos puedes ayudar difundiendo el aviso de la reunión [en LinkedIn {{< fa brands linkedin >}}](https://www.linkedin.com/company/santiagorusers) y en [Twitter/X {{< fa brands twitter >}}](https://x.com/SantiagoRusers/)
-
 
 
 

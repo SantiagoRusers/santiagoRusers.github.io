@@ -9,10 +9,10 @@
 <link>https://santiagoRusers.github.io/</link>
 <atom:link href="https://santiagoRusers.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>Sitio web de la comunidad de usuarias y usuarios de R en Santiago de Chile</description>
-<generator>quarto-1.9.37</generator>
+<generator>quarto-1.10.18</generator>
 <lastBuildDate>Wed, 20 Jan 2027 03:00:00 GMT</lastBuildDate>
 <item>
-  <title>Lanzamiento: Paquetes de R para análisis de datos sociales: votosCL y territorial</title>
+  <title>Presentación: Paquetes de R para análisis de datos sociales: votosCL y territorial</title>
   <dc:creator>Soledad Araya y Bastián Olea</dc:creator>
   <link>https://santiagoRusers.github.io/posts/taller_enero_2027/</link>
   <description><![CDATA[ 
@@ -33,34 +33,13 @@
 <ul>
 <li><strong>20 de enero de 2027, 19:30 hrs.</strong> (Santiago), online</li>
 </ul>
-<!-- :::{.boton} -->
-<!-- <a href = "https://us06web.zoom.us/j/87107671788?pwd=4kPLbSr4ZaWc1HX1XfbMeOWIkrVWah.1" target = "_blank"> -->
-<!--  Conéctate por Zoom -->
-<!-- </a> -->
-<!-- ::: -->
+<div class="boton">
+<p><a href="reunion_2027-01-20.ics" download="reunion_2027-01-20.ics" type="text/calendar"> <i class="fa-solid fa-calendar-plus fa-2x" aria-label="calendar-plus"></i> Agregar a Calendario</a></p>
+</div>
 <!-- botón de google calendar --->
-<!---
-:::{.boton}
-<a href = "https://calendar.app.google/NTxLqdsF71ixHKq59" 
-target = "_blank">
-
- Agregar a Google Calendar
-
-</a>
-:::
---->
-<!-- botón de descargar calendario --->
-<!---
-:::{.boton}
-<a href="evento_r_chile.ics" 
-download="evento_r_chile.ics">
-
- Descargar para Calendario
-
-</a>
-:::
-
---->
+<div class="boton">
+<p><a href="https://calendar.app.google/mPyxcVmXf3LHqZdn7" target="_blank"> <i class="fa-solid fa-calendar fa-2x" aria-label="calendar"></i> Agregar a Google Calendar </a></p>
+</div>
 <p>Nos puedes ayudar difundiendo el aviso de la reunión <a href="https://www.linkedin.com/company/santiagorusers">en LinkedIn <i class="fa-brands fa-linkedin" aria-label="linkedin"></i></a> y en <a href="https://x.com/SantiagoRusers/">Twitter/X <i class="fa-brands fa-twitter" aria-label="twitter"></i></a></p>
 <p>Por mientras, puedes unirte al <strong>chat grupal</strong> para conversar y ayudar a coordinar la reunión!</p>
 <div id="boton" style="padding: 4px; border-radius: 5px; padding-left: 24px; background-color: #6A3274; margin-top: 24px; margin-bottom: 24px;

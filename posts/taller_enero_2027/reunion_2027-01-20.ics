@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//santiagoRusers//ES
+BEGIN:VEVENT
+UID:reunion_2027-01-20.ics@santiagorusers.github.io
+DTSTAMP:20261229T004242Z
+DTSTART:20270120T223000Z
+DTEND:20270121T003000Z
+SUMMARY:Presentación: Paquetes de R para análisis de datos sociales
+LOCATION:https://us06web.zoom.us/j/88161537411?pwd=5WfvQYsj8LzIY6aLXBc7MjcO
+ vhLzxb.1
+URL:https://us06web.zoom.us/j/88161537411?pwd=5WfvQYsj8LzIY6aLXBc7MjcOvhLzx
+ b.1
+DESCRIPTION:Conéctate por Zoom: https://us06web.zoom.us/j/88161537411?pwd=
+ 5WfvQYsj8LzIY6aLXBc7MjcOvhLzxb.1\n\nPara más información: https://santia
+ gorusers.github.io
+END:VEVENT
+END:VCALENDAR
